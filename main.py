@@ -1,13 +1,13 @@
 """Contest entry for "Indonesia in One Line".
 
 One line promoting Indonesia to someone who has never been:
-seventeen thousand islands, volcanoes, jungle, and rendang.
-Writes the entry line to /output/entry.txt (UTF-8, newline-terminated).
+seventeen thousand islands where strangers feed you rendang before asking your name.
+Writes the entry line to /output/entry.txt (UTF-8, ending with a newline).
 """
 
 import os
 
-LINE = "Indonesia is 17,000 islands of volcanoes, jungle and rendang so good it was voted the world's best dish — pick any horizon and it comes with breakfast."
+LINE = "Seventeen thousand islands, and on every one of them someone will wave you in out of the rain, sit you down, and feed you rendang before they ask your name."
 OUTPUT_PATH = "/output/entry.txt"
 
 
